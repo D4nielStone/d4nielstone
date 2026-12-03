@@ -5,6 +5,10 @@ C++ developer focused on game engines, graphics programming and software systems
 
 # Featured Projects
 
+## Web Store Exemple
+
+An online bookstore. It's a clone of the Amazon Kindle Store used to demonstrate full-stack development skills and work with AI agents.
+
 ## Bubble Engine
 
 A 3D game engine written in C++, focused on rendering, assets, physics and editor tooling.
