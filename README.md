@@ -3,5 +3,5 @@
 > Hello! I'm Daniel. Looking for featured repositories? You can find it right below me :)
 
 ```python
-print("Hello World!")
+print("Give me a star?")
 ```
