@@ -1,21 +1,3 @@
-![Banner](https://cdn.phototourl.com/anon/2026-12-04-6334de03-863f-4dcd-8b0e-373766d64130.jpg)
+<img width="3064" height="522" alt="2026-12-04-6334de03-863f-4dcd-8b0e-373766d64130" src="https://github.com/user-attachments/assets/d7f5c929-9050-4a98-8256-a77dd700a3ef" />
 
-C++ and Web developer.
-
-# Featured Projects
-
-## Folio
-
-An online bookstore. It's a clone of the Amazon Kindle Store used to demonstrate full-stack development skills and work with AI agents.
-
-## Bubble Engine
-
-A 3D game engine written in C++, focused on rendering, assets, physics and editor tooling.
-
-## BGUI
-
-A C++ GUI library designed to be independent from the underlying graphics API.
-
-## Multiplayer RPG
-
-A browser-based multiplayer RPG using WebGL and a server-authoritative architecture.
+Hello! I'm Daniel. Looking for featured repositories? You can find my it right below me :)
