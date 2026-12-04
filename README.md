@@ -1,6 +1,3 @@
-Daniel Oliveira
-===
-
 ![Banner](https://cdn.phototourl.com/anon/2026-12-04-6334de03-863f-4dcd-8b0e-373766d64130.jpg)
 
 C++ and Web developer.
